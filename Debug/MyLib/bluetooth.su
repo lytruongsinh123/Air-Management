@@ -1,0 +1,6 @@
+../MyLib/bluetooth.c:4:6:HC06_Init	16	static
+../MyLib/bluetooth.c:8:19:HC06_Send	24	static
+../MyLib/bluetooth.c:12:19:HC06_SendString	24	static
+../MyLib/bluetooth.c:16:19:HC06_Receive	24	static
+../MyLib/bluetooth.c:20:19:HC06_ReceiveByte	24	static
+../MyLib/bluetooth.c:24:9:HC06_IsAvailable	16	static

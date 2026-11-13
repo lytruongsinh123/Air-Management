@@ -1,0 +1,14 @@
+../MyLib/fall_detection.c:34:20:ADXL346_CS_Low	1
+../MyLib/fall_detection.c:39:20:ADXL346_CS_High	1
+../MyLib/fall_detection.c:44:26:ADXL346_WriteReg	1
+../MyLib/fall_detection.c:61:26:ADXL346_ReadRegs	5
+../MyLib/fall_detection.c:91:14:FallDetection_VectorMagnitude	1
+../MyLib/fall_detection.c:96:6:FallDetection_SetDefaultConfig	2
+../MyLib/fall_detection.c:112:6:FallDetection_SetConfig	9
+../MyLib/fall_detection.c:133:19:FallDetection_Init	10
+../MyLib/fall_detection.c:224:13:FallDetection_UpdateStateMachine	15
+../MyLib/fall_detection.c:331:19:FallDetection_Update	4
+../MyLib/fall_detection.c:371:9:FallDetection_IsDetected	3
+../MyLib/fall_detection.c:376:23:FallDetection_GetState	2
+../MyLib/fall_detection.c:381:7:FallDetection_GetMagnitudeG	2
+../MyLib/fall_detection.c:386:6:FallDetection_Reset	2

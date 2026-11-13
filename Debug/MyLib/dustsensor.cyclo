@@ -1,0 +1,4 @@
+../MyLib/dustsensor.c:6:13:Dust_WaitFrom	2
+../MyLib/dustsensor.c:15:6:Dust_Init	4
+../MyLib/dustsensor.c:46:9:Dust_Sampling	8
+../MyLib/dustsensor.c:85:9:Dust_Read	9

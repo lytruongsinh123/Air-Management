@@ -1,0 +1,2 @@
+../MyLib/buzzer.c:3:6:Buzzer_On	8	static
+../MyLib/buzzer.c:12:6:Buzzer_Off	8	static

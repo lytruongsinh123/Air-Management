@@ -1,0 +1,8 @@
+../MyLib/ens160.c:8:26:ENS160_WriteReg	32	static
+../MyLib/ens160.c:16:26:ENS160_ReadReg	40	static
+../MyLib/ens160.c:24:16:ENS160_CheckPartID	24	static
+../MyLib/ens160.c:34:16:AHT21_CRC8	24	static
+../MyLib/ens160.c:46:6:ENS160_Init	32	static
+../MyLib/ens160.c:108:6:ENS160_Read	24	static
+../MyLib/ens160.c:139:9:ENS160_SetTempHum	48	static
+../MyLib/ens160.c:167:6:ENS160_ReadAHT21	48	static
