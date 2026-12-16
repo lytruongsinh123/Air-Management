@@ -68,3 +68,13 @@ Generated artifacts from an existing build are in the `Debug/` directory.
 - Flash-backed configuration uses a reserved sector/page selected for the target MCU.
 - The application is tuned for the STM32F411CEU6 and may require pin/peripheral updates when moved to another board.
 - CubeMX peripheral and pin configuration is stored in `Air_Mangement2.ioc`.
+
+## Project Images
+
+A few photos from the `dataset/images` collection show the prototype and its live air-quality display.
+
+<p align="center">
+  <img src="dataset/images/00afba27fb997bc72288.jpg" alt="Air Management prototype with live readings on the TFT" width="260">
+  <img src="dataset/images/3678467606c88696dfd9.jpg" alt="Prototype hardware and air-quality display" width="260">
+  <img src="dataset/images/b82a05e84456c4089d47.jpg" alt="Air-quality readings shown on the TFT during setup" width="260">
+</p>
