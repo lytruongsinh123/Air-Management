@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="940" viewBox="0 0 1280 940" role="img" aria-labelledby="title description">
+  <title id="title">Air Management wiring diagram</title>
+  <desc id="description">STM32F411CEU6 connections for the display, sensors, Bluetooth module, fan control, buzzer, and buttons.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #526078; }
+      .box { fill: #fff; stroke: #9aa8bd; stroke-width: 2; rx: 14; }
+      .mcu { fill: #eaf1ff; stroke: #315ca8; stroke-width: 3; rx: 18; }
+      .heading { font-size: 20px; font-weight: 700; }
+      .detail { font-size: 15px; }
+      .wire-label { font-size: 13px; font-weight: 700; }
+      .wire { fill: none; stroke-width: 4; stroke-linecap: round; }
+      .spi { stroke: #7952a5; }
+      .i2c1 { stroke: #2176ae; }
+      .i2c2 { stroke: #158a8a; }
+      .adc { stroke: #3c8b55; }
+      .uart { stroke: #d27b28; }
+      .pwm { stroke: #c34f52; }
+      .gpio { stroke: #68758a; }
+      .note { fill: #fff8df; stroke: #d7ad41; stroke-width: 1.5; rx: 10; }
+      .note-text { font-size: 14px; fill: #5c4a16; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="940" fill="#f7f9fc"/>
+  <text x="640" y="46" text-anchor="middle" class="title">Air Management - Wiring Overview</text>
+  <text x="640" y="72" text-anchor="middle" class="subtitle">Pin assignments follow Air_Mangement2.ioc and the firmware peripheral setup</text>
+
+  <rect x="430" y="100" width="420" height="150" class="box"/>
+  <text x="640" y="136" text-anchor="middle" class="heading">ST7789 TFT Display</text>
+  <text x="640" y="169" text-anchor="middle" class="detail">SCK - PA5 (SPI1_SCK)  |  MOSI - PA7 (SPI1_MOSI)</text>
+  <text x="640" y="197" text-anchor="middle" class="detail">CS - PA3  |  DC - PA4  |  RST - PA6</text>
+  <path d="M535 250 V315 H535 V330 M745 250 V300 H745 V330" class="wire spi"/>
+  <text x="520" y="292" text-anchor="end" class="wire-label" fill="#7952a5">SPI1</text>
+
+  <rect x="430" y="330" width="420" height="280" class="mcu"/>
+  <text x="640" y="379" text-anchor="middle" class="heading">STM32F411CEU6</text>
+  <text x="640" y="414" text-anchor="middle" class="detail">Main controller / STM32CubeIDE + FreeRTOS</text>
+  <line x1="475" y1="435" x2="805" y2="435" stroke="#c6d2e5" stroke-width="1.5"/>
+  <text x="640" y="469" text-anchor="middle" class="detail">I2C1: PB6 / PB7  |  I2C2: PB10 / PB9</text>
+  <text x="640" y="499" text-anchor="middle" class="detail">USART1: PA9 / PA10  |  ADC1_IN0: PA0</text>
+  <text x="640" y="529" text-anchor="middle" class="detail">TIM1_CH1: PA8  |  Buzzer: PB0</text>
+  <text x="640" y="559" text-anchor="middle" class="detail">Buttons: PB12 / PB13 / PB14</text>
+
+  <rect x="40" y="300" width="290" height="110" class="box"/>
+  <text x="185" y="340" text-anchor="middle" class="heading">BMP280</text>
+  <text x="185" y="373" text-anchor="middle" class="detail">SCL - PB6  |  SDA - PB7</text>
+  <text x="185" y="395" text-anchor="middle" class="detail">I2C1</text>
+  <path d="M330 355 H430" class="wire i2c1"/>
+  <text x="380" y="346" text-anchor="middle" class="wire-label" fill="#2176ae">I2C1</text>
+
+  <rect x="40" y="450" width="290" height="110" class="box"/>
+  <text x="185" y="490" text-anchor="middle" class="heading">ENS160</text>
+  <text x="185" y="523" text-anchor="middle" class="detail">SCL - PB10  |  SDA - PB9</text>
+  <text x="185" y="545" text-anchor="middle" class="detail">I2C2</text>
+  <path d="M330 505 H430" class="wire i2c2"/>
+  <text x="380" y="496" text-anchor="middle" class="wire-label" fill="#158a8a">I2C2</text>
+
+  <rect x="40" y="600" width="290" height="110" class="box"/>
+  <text x="185" y="640" text-anchor="middle" class="heading">Dust Sensor</text>
+  <text x="185" y="673" text-anchor="middle" class="detail">Analog output - PA0 / ADC1_IN0</text>
+  <text x="185" y="695" text-anchor="middle" class="detail">DUST_LED control - PA1</text>
+  <path d="M330 655 H385 V555 H430" class="wire adc"/>
+  <text x="379" y="640" text-anchor="middle" class="wire-label" fill="#3c8b55">ADC</text>
+
+  <rect x="950" y="300" width="290" height="110" class="box"/>
+  <text x="1095" y="340" text-anchor="middle" class="heading">HC-06 Bluetooth</text>
+  <text x="1095" y="373" text-anchor="middle" class="detail">HC-06 RX - PA9 / USART1_TX</text>
+  <text x="1095" y="395" text-anchor="middle" class="detail">HC-06 TX - PA10 / USART1_RX</text>
+  <path d="M850 395 H900 V355 H950" class="wire uart"/>
+  <text x="900" y="384" text-anchor="middle" class="wire-label" fill="#d27b28">UART</text>
+
+  <rect x="950" y="450" width="290" height="110" class="box"/>
+  <text x="1095" y="490" text-anchor="middle" class="heading">Fan Driver</text>
+  <text x="1095" y="523" text-anchor="middle" class="detail">PWM input - PA8 / TIM1_CH1</text>
+  <text x="1095" y="545" text-anchor="middle" class="detail">Use an external driver stage</text>
+  <path d="M850 490 H950" class="wire pwm"/>
+  <text x="900" y="481" text-anchor="middle" class="wire-label" fill="#c34f52">PWM</text>
+
+  <rect x="950" y="600" width="290" height="110" class="box"/>
+  <text x="1095" y="640" text-anchor="middle" class="heading">Buzzer</text>
+  <text x="1095" y="673" text-anchor="middle" class="detail">Control - PB0 / BUZZER_OUT</text>
+  <text x="1095" y="695" text-anchor="middle" class="detail">Follow buzzer module polarity</text>
+  <path d="M850 555 H900 V655 H950" class="wire gpio"/>
+  <text x="900" y="580" text-anchor="middle" class="wire-label" fill="#68758a">GPIO</text>
+
+  <rect x="430" y="700" width="420" height="115" class="box"/>
+  <text x="640" y="740" text-anchor="middle" class="heading">Threshold Buttons</text>
+  <text x="640" y="774" text-anchor="middle" class="detail">SET - PB12  |  UP - PB13  |  DOWN - PB14</text>
+  <text x="640" y="798" text-anchor="middle" class="detail">Each button connects its GPIO input to GND</text>
+  <path d="M640 610 V700" class="wire gpio"/>
+
+  <rect x="210" y="850" width="860" height="58" class="note"/>
+  <text x="640" y="875" text-anchor="middle" class="note-text">Power modules according to their specifications and connect all grounds together.</text>
+  <text x="640" y="897" text-anchor="middle" class="note-text">Do not power the fan directly from an MCU pin; use a suitable driver and supply.</text>
+</svg>
