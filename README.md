@@ -78,3 +78,9 @@ A few photos from the `dataset/images` collection show the prototype and its liv
   <img src="dataset/images/3678467606c88696dfd9.jpg" alt="Prototype hardware and air-quality display" width="260">
   <img src="dataset/images/b82a05e84456c4089d47.jpg" alt="Air-quality readings shown on the TFT during setup" width="260">
 </p>
+
+<p align="center">
+  <img src="dataset/images/2e5c3e9a7f24ff7aa635.jpg" alt="Prototype showing live readings in normal air conditions" width="260">
+  <img src="dataset/images/754e377577cbf795aeda.jpg" alt="Close-up of the air-quality readings and thresholds" width="260">
+  <img src="dataset/images/8b8ae362a2dc22827bcd.jpg" alt="Prototype display showing a high-dust warning" width="260">
+</p>
