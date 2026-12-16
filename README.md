@@ -69,6 +69,14 @@ Generated artifacts from an existing build are in the `Debug/` directory.
 - The application is tuned for the STM32F411CEU6 and may require pin/peripheral updates when moved to another board.
 - CubeMX peripheral and pin configuration is stored in `Air_Mangement2.ioc`.
 
+## Wiring Diagram
+
+The diagram below follows the pin assignments in `Air_Mangement2.ioc` and the firmware peripheral configuration.
+
+![Air Management wiring diagram](docs/wiring-diagram.svg)
+
+Buttons connect their GPIO inputs to GND. Use a suitable driver and external supply for the fan, power each module according to its specifications, and connect all grounds together.
+
 ## Project Images
 
 A few photos from the `dataset/images` collection show the prototype and its live air-quality display.
